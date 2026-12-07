@@ -1,0 +1,461 @@
+[
+  {
+    "id": "J1",
+    "type": "Journal",
+    "year": 2026,
+    "title": "Detection error probability analysis over atmospheric quantum channels with pointing errors: A physically admissible bounded transmissivity framework",
+    "authors": "Y. H. Al-Badarneh, O. S. Badarneh, Alshawaqfeh, Mustafa K, M. O. Hasna, T. M. Khattab, S. Muhaidat, O. Alhussein, and K. A. Qaraqe",
+    "venue": "IEEE Transactions on Quantum Engineering, 2026.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J2",
+    "type": "Journal",
+    "year": 2026,
+    "title": "M-ary thermal noise modulation (M-TNM): Optimal detection and performance analysis",
+    "authors": "Alshawaqfeh, Mustafa K, Y. H. Al-Badarneh, O. S. Badarneh, M. O. Hasna, and T. M. Khattab",
+    "venue": "IEEE Internet of Things Journal, 2026.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J3",
+    "type": "Journal",
+    "year": 2026,
+    "title": "When future communications shift toward narrow beams: A forward-looking survey on pointing errors and alignment limits",
+    "authors": "M. Ghanbari, M. T. Dabiri, O. S. Badarneh, M. Hasna, Y. H. Al-Badarneh, t. Alshawaqfeh, and K. A. Qaraqe",
+    "venue": "IEEE Open Journal of the Communications Society, 2026.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J4",
+    "type": "Journal",
+    "year": 2026,
+    "title": "Wireless-powered communications for next-generation networks: A comprehensive throughput analysis under nonlinear energy harvesting",
+    "authors": "Y. H. Al-Badarneh, O. S. Badarneh, Alshawaqfeh, Mustafa K, T. M. Khattab, M. O. Hasna, and K. A. Qaraqe",
+    "venue": "IEEE Internet of Things Journal, 2026.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J5",
+    "type": "Journal",
+    "year": 2025,
+    "title": "A unified MGF-based performance analysis of quantum communications over turbulence channels with pointing errors",
+    "authors": "Y. H. Al-Badarneh, O. S. Badarneh, Alshawaqfeh, Mustafa K, T. M. Khattab, and M. O. Hasna",
+    "venue": "IEEE Wireless Communications Letters, 2025.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J6",
+    "type": "Journal",
+    "year": 2025,
+    "title": "Online charger-placement algorithm for sustainable energy-harvesting wireless sensor networks",
+    "authors": "A. M. Gharaibeh, O. S. Badarneh, Alshawaqfeh, Mustafa K, and F. S. Almehmadi",
+    "venue": "IEEE Open Journal of the Communications Society, 2025.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J7",
+    "type": "Journal",
+    "year": 2025,
+    "title": "Capacity of wireless channels under transceiver hardware impairments and adaptive transmission techniques",
+    "authors": "Y. H. Al-Badarneh, O. S. Badarneh, Alshawaqfeh, Mustafa K, M. O. Hasna, and T. M. Khattab",
+    "venue": "IEEE Communications Letters, 2025.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J8",
+    "type": "Journal",
+    "year": 2025,
+    "title": "Ergodic capacity analysis of wireless channels using iterated laplace transform",
+    "authors": "Y. H. Al-Badarneh, Alshawaqfeh, Mustafa K., O. S. Badarneh, and M. O. Hasna",
+    "venue": "IEEE Transactions on Vehicular Technology, pp. 1–14, 2025.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J9",
+    "type": "Journal",
+    "year": 2025,
+    "title": "On the performance of RIS-assisted energy harvesting over mixed dual-hop RF-FSO communications",
+    "authors": "Alshawaqfeh, Mustafa K, O. S. Badarneh, and Y. H. Al-Badarneh",
+    "venue": "Physical Communication, p. 102615, 2025.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J10",
+    "type": "Journal",
+    "year": 2024,
+    "title": "Thermal noise modulation: Optimal detection and performance analysis",
+    "authors": "Alshawaqfeh, Mustafa K, O. S. Badarneh, Y. H. Al-Badarneh, M. T. Dabiri, and M. O. Hasna",
+    "venue": "IEEE Communications Letters, 2024.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J11",
+    "type": "Journal",
+    "year": 2024,
+    "title": "Performance analysis of RIS-assisted spectrum sharing systems",
+    "authors": "Y. H. Al-Badarneh, Alshawaqfeh, Mustafa K, O. S. Badarneh, and Y. M. Khattabi",
+    "venue": "IEEE Transactions on Cognitive Communications and Networking, 2024.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J12",
+    "type": "Journal",
+    "year": 2023,
+    "title": "Selection combining over log-logistic fading channels with applications to underwater optical wireless communications",
+    "authors": "Y. H. Al-Badarneh, Alshawaqfeh, Mustafa K, and O. S. Badarneh",
+    "venue": "IEEE Wireless Communications Letters, 2023.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J13",
+    "type": "Journal",
+    "year": 2022,
+    "title": "Meta-analyst: a user-friendly tool for metagenomic biomarker detection and phenotype classification",
+    "authors": "Alshawaqfeh, Mustafa, S. Rababah, A. Hayajneh, A. Gharaibeh, and E. Serpedin",
+    "venue": "BMC Medical Research Methodology, vol. 22, no. 1, p. 336, 2022.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J14",
+    "type": "Journal",
+    "year": 2022,
+    "title": "Tree-search-based optimal and suboptimal low complexity detectors for differential space shift keying MIMO system",
+    "authors": "Alshawaqfeh, Mustafa, A. Gharaibeh, and R. Mesleh",
+    "venue": "IEEE Transactions on Wireless Communications, 2022.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J15",
+    "type": "Journal",
+    "year": 2022,
+    "title": "Optimal low complexity detector for signed-quadrature spatial modulation MIMO system",
+    "authors": "Alshawaqfeh, Mustafa, A. Gharaibeh, and R. Mesleh",
+    "venue": "IEEE Journal on Selected Areas in Communications, vol. 40, no. 10, pp. 2855–2864, 2022.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J16",
+    "type": "Journal",
+    "year": 2022,
+    "title": "Performance analysis of digital transmission in interference-limited networks",
+    "authors": "Alshawaqfeh, Mustafa K, O. S. Badarneh, and F. S. Almehmadi",
+    "venue": "Telecommunication Systems, vol. 79, no. 2, pp. 233–247, 2022.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J17",
+    "type": "Journal",
+    "year": 2022,
+    "title": "Selection combining over the extended 𝜂-𝜇 fading channels",
+    "authors": "O. S. Badarneh, Alshawaqfeh, Mustafa K, F. S. Almehmadi, and H. S. Silva",
+    "venue": "IEEE Wireless Communications Letters, vol. 11, no. 4, pp. 722–726, 2022.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J18",
+    "type": "Journal",
+    "year": 2022,
+    "title": "Performance of mobile networks under composite F fading channels",
+    "authors": "Shawaqfeh, Mustafa K and O. S. Badarneh",
+    "venue": "Digital Communications and Networks, vol. 8, no. 1, pp. 25– 32, 2022.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J19",
+    "type": "Journal",
+    "year": 2021,
+    "title": "Music of metagenomics—a review of its applications, analysis pipeline, and associated tools",
+    "authors": "B. Wajid, F. Anwar, I. Wajid, H. Nisar, S. Meraj, A. Zafar, Al-Shawaqfeh, Mustafa Kamal, A. R. Ekti, A. Khatoon, and J. S. Suchodolski",
+    "venue": "Functional & Integrative Genomics, pp. 1–24, 2021.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J20",
+    "type": "Journal",
+    "year": 2020,
+    "title": "Effects of metronidazole on the fecal microbiome and metabolome in healthy dogs",
+    "authors": "R. Pilla, F. P. Gaschen, J. W. Barr, E. Olson, J. Honneffer, B. C. Guard, A. B. Blake, D. Villanueva, M. R. Khattab, Alshawaqfeh, Mustafa, et al.",
+    "venue": "Journal of Veterinary Internal Medicine, vol. 34, no. 5, pp. 1853–1866, 2020.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J21",
+    "type": "Journal",
+    "year": 2020,
+    "title": "A novel low complexity–sparse recovery detector for differential space shift keying MIMO system",
+    "authors": "Alshawaqfeh, Mustafa and R. Mesleh",
+    "venue": "IEEE Communications Letters, vol. 24, no. 7, pp. 1514–1518, 2020.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J22",
+    "type": "Journal",
+    "year": 2020,
+    "title": "Reduced complexity sparse recovery detectors for differential space shift keying MIMO system",
+    "authors": "Alshawaqfeh, Mustafa and R. Mesleh",
+    "venue": "IEEE Transactions on Vehicular Technology, vol. 69, no. 4, pp. 4558–4562, 2020.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J23",
+    "type": "Journal",
+    "year": 2018,
+    "title": "Robust recurrent CNV detection in the presence of inter-subject variability",
+    "authors": "Alshawaqfeh, Mustafa, A. Al Kawam, E. Serpedin, and A. Datta",
+    "venue": "IEEE/ACM Transactions on Computational Biology and Bioinformatics, vol. 17, no. 3, pp. 1056–1067, 2018.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J24",
+    "type": "Journal",
+    "year": 2018,
+    "title": "An efficient online cache replacement algorithm for 5G networks",
+    "authors": "A. Gharaibeh, I. Hababeh, and Alshawaqfeh, Mustafa",
+    "venue": "IEEE Access, vol. 6, pp. 41179–41187, 2018.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J25",
+    "type": "Journal",
+    "year": 2018,
+    "title": "Simulating variance heterogeneity in quantitative genome wide association studies",
+    "authors": "A. Al Kawam, Alshawaqfeh, Mustafa, J. J. Cai, E. Serpedin, and A. Datta",
+    "venue": "BMC Bioinformatics, vol. 19, no. 3, pp. 35–44, 2018.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J26",
+    "type": "Journal",
+    "year": 2017,
+    "title": "Reliable biomarker discovery from metagenomic data via RegLRSD algorithm",
+    "authors": "Alshawaqfeh, Mustafa, A. Bashaireh, E. Serpedin, and J. Suchodolski",
+    "venue": "BMC Bioinformatics, vol. 18, no. 1, pp. 1–17, 2017.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J27",
+    "type": "Journal",
+    "year": 2017,
+    "title": "Consistent metagenomic biomarker detection via robust PCA",
+    "authors": "Alshawaqfeh, Mustafa, A. Bashaireh, E. Serpedin, and J. Suchodolski",
+    "venue": "Biology Direct, vol. 12, no. 1, pp. 1–16, 2017.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J28",
+    "type": "Journal",
+    "year": 2017,
+    "title": "A dysbiosis index to assess microbial changes in fecal samples of dogs with chronic inflammatory enteropathy",
+    "authors": "Alshawaqfeh, M, B. Wajid, Y. Minamoto, M. Markel, J. Lidbury, J. Steiner, E. Serpedin, and J. Suchodolski",
+    "venue": "FEMS Microbiology Ecology, vol. 93, no. 11, p. fix136, 2017.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J29",
+    "type": "Journal",
+    "year": 2017,
+    "title": "Inferring microbial interaction networks from metagenomic data using SgLV-EKF algorithm",
+    "authors": "Alshawaqfeh, Mustafa, E. Serpedin, and A. B. Younes",
+    "venue": "BMC Genomics, vol. 18, no. 3, pp. 1–12, 2017.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J30",
+    "type": "Journal",
+    "year": 2016,
+    "title": "A dysbiosis index to assess microbial changes in fecal samples of dogs with chronic enteropathy.",
+    "authors": "Alshawaqfeh, Mustafa, B. Wajid, M. Guard, Y. Minamoto, J. Lidbury, J. Steiner, E. Serpedin, and J. Suchodolski",
+    "venue": "Journal of Veterinary Internal Medicine, vol. 30, no. 4, 2016.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J31",
+    "type": "Journal",
+    "year": 2016,
+    "title": "Effects of a hydrolyzed protein diet and metronidazole on the fecal microbiome and metabolome in healthy dogs.: Gi07",
+    "authors": "J. Suchodolski, E. Olson, J. Honneffer, B. Guard, A. Blake, Mustafa, Alshawaqfeh, J. Steiner, J. Barr, and F. Gaschen",
+    "venue": "Journal of Veterinary Internal Medicine, vol. 30, no. 4, 2016.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J32",
+    "type": "Journal",
+    "year": 2015,
+    "title": "An overview of NCA-based algorithms for transcriptional regulatory network inference",
+    "authors": "X. Wang, Alshawaqfeh, Mustafa, X. Dang, B. Wajid, A. Noor, M. Qaraqe, and E. Serpedin",
+    "venue": "Microarrays, vol. 4, no. 4, pp. 596–617, 2015.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "J33",
+    "type": "Journal",
+    "year": 2013,
+    "title": "Collision avoidance slot allocation scheme for multi-cluster wireless sensor networks",
+    "authors": "Alshawaqfeh, Mustafa, A. Abu-El-Haija, and M. J. A. Rahman",
+    "venue": "Wireless Networks, vol. 19, no. 6, pp. 1187–1201, 2013.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C1",
+    "type": "Conference",
+    "year": 2026,
+    "title": "WiFi CSI-based in-vehicle occupant counting: Impact of sensor location and cross-location generalization",
+    "authors": "W. Ejkhidem and Alshawaqfeh, Mustafa K",
+    "venue": "in International Conference on FutureTech 2026 (ICFT), 2026.",
+    "status": "Accepted"
+  },
+  {
+    "id": "C2",
+    "type": "Conference",
+    "year": 2026,
+    "title": "Comparative evaluation of machine-learning algorithms for vibration-based anomaly detection in roller bearings for industrial fans",
+    "authors": "V. U. Chebbi, J.-C. Kuhr, Shawaqfeh, Mustafa, and A. Almuhtady",
+    "venue": "in International Conference on FutureTech 2026 (ICFT), 2026.",
+    "status": "Accepted"
+  },
+  {
+    "id": "C3",
+    "type": "Conference",
+    "year": 2026,
+    "title": "Artificial intelligence-based fire detection via wifi sensing",
+    "authors": "W. Ejkhidem and Alshawaqfeh, Mustafa K",
+    "venue": "in 2026 6th European Conference on Communication Systems (ECCS), pp. 53–58, FH JOANNEUM University of Applied Sciences, 2026.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C4",
+    "type": "Conference",
+    "year": 2025,
+    "title": "AI-driven joint activity recognition and localization via WiFi sensing",
+    "authors": "Z. A. Safadi and Alshawaqfeh, Mustafa K",
+    "venue": "in IEEE International Conference on Internet of Things and Intelligence Systems (IoTaIS), IEEE, 2025.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C5",
+    "type": "Conference",
+    "year": 2025,
+    "title": "Fixed-threshold detection strategy for thermal noise modulation under rayleigh fading channels",
+    "authors": "Alshawaqfeh, Mustafa K, Y. H. Al-Badarneh, O. S. Badarneh, M. O. Hasna, and T. Khattab",
+    "venue": "in 36th IEEE International Symposium on Personal, Indoor and Mobile Radio Communications (PIMRC), IEEE, 2025.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C6",
+    "type": "Conference",
+    "year": 2025,
+    "title": "Evaluating the impact of channel conditions on radio frequency fingerprint identification performance",
+    "authors": "Alshawaqfeh, Mustafa K, A. H. Gharaibeh, B. B. Maqableh, A. M. Gharaibeh, and Y. H. Al-Badarneh",
+    "venue": "in 7th International Conference on Computer Communication and the Internet (ICCCI), pp. 44–49, IEEE, 2025.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C7",
+    "type": "Conference",
+    "year": 2024,
+    "title": "GNU radio-based SSK MIMO system: From concept to reality",
+    "authors": "R. Mesleh, O. Hiar, A. Alolimat, and Alshawaqfeh, Mustafa",
+    "venue": "in 11th International Conference On Electrical And Electronics Engineering (ICEEE), IEEE, 2024.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C8",
+    "type": "Conference",
+    "year": 2023,
+    "title": "Digital communication software–defined radio–transceiver implementation using MATLAB and USRP",
+    "authors": "A. Alashqar, R. Mesleh, and Alshawaqfeh, Mustafa",
+    "venue": "in 2023 International Wireless Communications and Mobile Computing (IWCMC), pp. 929–934, IEEE, 2023.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C9",
+    "type": "Conference",
+    "year": 2022,
+    "title": "Optimizing charging station placement in energy-harvesting wireless sensor networks",
+    "authors": "A. Gharaibeh, Shawaqfeh, Mustafa, and O. Badarneh",
+    "venue": "in 2022 2nd International Conference on Electrical, Computer, Communications and Mechatronics Engineering, pp. 299– 304, IEEE, 2022.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C10",
+    "type": "Conference",
+    "year": 2022,
+    "title": "Structured-sparse recovery detectors for large-scale differential space shift keying mimo system",
+    "authors": "Shawaqfeh, Mustafa, A. Gharaibeh, and R. Mesleh",
+    "venue": "in 2022 2nd European Conference on Communication System (ECCS).",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C11",
+    "type": "Conference",
+    "year": 2021,
+    "title": "Efficient IoT compatible sparse recovery-based detectors for differential space shift keying mimo system",
+    "authors": "Shawaqfeh, Mustafa, B. Maqableh, and R. Mesleh",
+    "venue": "in 2021 8th International Conference on Electrical and Electronics Engineering (ICEEE), pp. 299–304, IEEE, 2021.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C12",
+    "type": "Conference",
+    "year": 2020,
+    "title": "Performance analysis of mobile iot networks over composite fading channels",
+    "authors": "O. S. Badarneh, Shawaqfeh, Mustafa K, and M. Kadoch",
+    "venue": "in 2020 International Wireless Communications and Mobile Computing (IWCMC), pp. 1234–1239, IEEE, 2020.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C13",
+    "type": "Conference",
+    "year": 2019,
+    "title": "A hybrid feature selection method for classifying metagenomic data in relation to inflammatory bowel disease",
+    "authors": "Alshawaqfeh, Mustafa, A. Gharaibeh, and B. Wajid",
+    "venue": "in Proceedings of the 2019 3rd International Conference on Advances in Artificial Intelligence, pp. 86–89, 2019.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C14",
+    "type": "Conference",
+    "year": 2019,
+    "title": "Detecting recurrent copy number variations from acgh data via smoothness-constrained models",
+    "authors": "Alshawaqfeh, Mustafa and A. Gharaibeh",
+    "venue": "in 2019 16th International MultiConference on Systems, Signals & Devices (SSD), pp. 28–33, IEEE, 2019.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C15",
+    "type": "Conference",
+    "year": 2019,
+    "title": "Prevalence and accuracy measures of diagnostic tests for metabolic syndrome in multi-ethnic groups",
+    "authors": "F. Mazhar, B. Wajid, F. Anwar, N. Mazhar, Alshawaqfeh, Mustafa, and E. Serpedin",
+    "venue": "in 2019 16th International Multi-Conference on Systems, Signals & Devices (SSD), pp. 170–175, IEEE, 2019.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C16",
+    "type": "Conference",
+    "year": 2018,
+    "title": "Robust fussed lasso model for recurrent copy number variation detection",
+    "authors": "Alshawaqfeh, Mustafa, A. AlKawam, and E. Serpedin",
+    "venue": "in 2018 24th International Conference on Pattern Recognition (ICPR), pp. 3772–3777, IEEE, 2018.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C17",
+    "type": "Conference",
+    "year": 2017,
+    "title": "Sparse-low rank matrix decomposition framework for identifying potential biomarkers for inflammatory bowel disease",
+    "authors": "Alshawaqfeh, Mustafa, A. Al Kawam, and E. Serpedin",
+    "venue": "in 2017 25th European Signal Processing Conference (EUSIPCO), pp. 1882–1886, IEEE, 2017.",
+    "status": "Listed in CV"
+  },
+  {
+    "id": "C18",
+    "type": "Conference",
+    "year": 2015,
+    "title": "A survey of machine learning algorithms and their applications in cognitive radio",
+    "authors": "Alshawaqfeh, Mustafa, X. Wang, A. R. Ekti, M. Z. Shakir, K. Qaraqe, and E. Serpedin",
+    "venue": "in International Conference on Cognitive Radio Oriented Wireless Networks, pp. 790–801, Springer, 2015.",
+    "status": "Listed in CV"
+  }
+]
